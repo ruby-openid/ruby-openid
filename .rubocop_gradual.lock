@@ -1,7 +1,4 @@
 {
-  "gemfiles/modular/style_local.gemfile:3010284027": [
-    [71, 23, 20, "Style/SafeNavigation: Use safe navigation (`&.`) instead of checking if an object exists before calling the method.", 1851388465]
-  ],
   "lib/hmac/hmac.rb:2320987708": [
     [42, 7, 102, "Style/For: Prefer `each` over `for`.", 141019575]
   ],
