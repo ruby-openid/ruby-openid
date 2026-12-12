@@ -35,8 +35,8 @@ gem "nomono", "~> 1.1", ">= 1.1.19", require: false # ruby >= 3.2.0
 
 eval_gemfile "gemfiles/modular/templating.gemfile" if
   ENV.fetch("K_JEM_TEMPLATING", "false").casecmp("true").zero? ||
-  ENV.fetch("STRUCTUREDMERGE_DEV", "false").casecmp("false") != 0 ||
-  ENV.fetch("STRUCTUREDMERGE_CORE_DEV", "false").casecmp("false") != 0
+    ENV.fetch("STRUCTUREDMERGE_DEV", "false").casecmp("false") != 0 ||
+    ENV.fetch("STRUCTUREDMERGE_CORE_DEV", "false").casecmp("false") != 0
 
 # Debugging
 eval_gemfile "gemfiles/modular/debug.gemfile"

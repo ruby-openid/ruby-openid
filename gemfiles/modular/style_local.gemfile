@@ -56,7 +56,7 @@ local_gem_requirements = {
   "rubocop-lts" => ["~> 18.4", ">= 18.4.3"],
   "rubocop-lts-rspec" => ["~> 1.0", ">= 1.0.7"],
   "rubocop-ruby2_7" => ["~> 3.0", ">= 3.0.7"],
-  "standard-rubocop-lts" => ["~> 2.0", ">= 2.0.14"],
+  "standard-rubocop-lts" => ["~> 2.0", ">= 2.0.14"]
 }
 
 local_gems = %w[rubocop-lts rubocop-lts-rspec rubocop-ruby2_7 standard-rubocop-lts]
