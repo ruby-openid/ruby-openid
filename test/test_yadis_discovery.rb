@@ -7,7 +7,7 @@ require_relative "testutil"
 require_relative "discoverdata"
 
 # this library
-require "ruby-openid2"
+require "ruby-openid"
 require "openid/yadis/discovery"
 require "openid/fetchers"
 require "openid/util"

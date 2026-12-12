@@ -59,9 +59,20 @@ module OpenID
       a.join("&")
     end
 
+    # Parse a query string into a Hash, keeping the first value for each key.
+    # Matches the old CGI.parse(qs) + first-value behavior, which Ruby 4.0
+    # removed from the default cgi library.
     def self.parse_query(qs)
       query = {}
-      CGI.parse(qs).each { |k, v| query[k] = v[0] }
+      qs.to_s.split(/[&;]/).each do |pair|
+        next if pair.empty?
+
+        key, value = pair.split("=", 2)
+        key = URI.decode_www_form_component(key)
+        next if query.key?(key) && !query[key].nil?
+
+        query[key] = value.nil? ? nil : URI.decode_www_form_component(value)
+      end
       query
     end
 

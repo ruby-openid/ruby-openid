@@ -44,7 +44,13 @@ Please file a bug if you notice a violation of semantic versioning.
   schedule, the last release, and `rake duel` compares local changes, with
   the benchmarks in `duel/`.
 
+- kettle-jem-template-20261206-002 - New optional `templates.include` / `templates.exclude` config keys layer durable per-project deviations over the template profile's default entries; both are re-applied on every templating run. Typical use: monorepos that lint at the root can exclude member RuboCop configs (`exclude: [.rubocop, .rubocop.yml, .rubocop_rspec.yml]`) without the profile sync restoring them.
+
 ### Changed
+
+- The gem is published as `ruby-openid` again (3.2.0+); the repository is now
+  `ruby-openid/ruby-openid`. `ruby-openid2` becomes a thin wrapper gem, built
+  from `fwd/ruby-openid2/`, that depends on `ruby-openid`.
 
 - Retemplated generated project metadata, support documentation, CI workflows,
   binstubs, and development dependency floors with `kettle-jem` v7.0.0.
@@ -65,23 +71,50 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20260801-001 - Generated README gem dashboard links now
   use ClickGems instead of BestGems.
 
-- [kc] kettle-jem/prepare: updated 31 project files since the last release:
-  - configuration (2)
-  - dependencies (29)
-
-- [kc] kettle-jem/template: updated 61 project files since the last release:
+- [kc] kettle-jem/template: updated 97 project files since the last release:
   - code and tests (5)
-  - configuration (1)
-  - dependencies (17)
-  - documentation (2)
-  - other (8)
-  - workflows (28)
+  - configuration (3)
+  - dependencies (47)
+  - documentation (3)
+  - other (14)
+  - workflows (25)
+
+- kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
+  badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.
+- kettle-jem-template-20261203-004 - Development Gemfiles now pass
+  `relative_paths: true` to `nomono` (`>= 1.1.20`) so sibling `Gemfile.lock`
+  PATH remotes stay relative and checkout-independent.
+- kettle-jem-template-20261203-006 - Trimmed generated `AGENTS.md` to ~4k
+  characters by removing duplicate sections, a hardcoded local path, and
+  IDE-specific tool names.
+- kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and
+  Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
+  (with `fail-fast: false` and `Jitujoshi71/soft-fail`) so macOS runner starvation does not turn the Current MRI badge red.
+- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
+  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
+- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
+  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
+- kettle-jem-template-20261206-001 - The modular templating Gemfile now admits `tree_sitter_language_pack` 2.x
+  (default requirements `"< 3", ">= 1.16.2"`, was `"~> 1.16", ">= 1.16.2"`), so bundles resolve the TSLP 2.0 alef-generated native binding; TSLP 2.0 requires Ruby >= 3.3, so older Rubies keep resolving 1.x.
+- kettle-jem-template-20261207-001 - Documented the changelog and release policy in `AGENTS.md`: user-facing changes require an `## [Unreleased]` entry in `CHANGELOG.md` in the same PR (added via `bundle exec kettle-changelog --add-unreleased-entry`, the only approved method), purely internal changes need no entry, and no release should be proposed or cut when `## [Unreleased]` is empty.
+- kettle-jem-template-20261210-003 - Gated `.github/workflows/platforms.yml` pull requests (macOS and Windows) on branch names (`platforms/*`, `macos/*`, `windows/*`, `feature/release*`) or `Release ` PR titles — matching JRuby and TruffleRuby workflows — and documented the branch conventions in `CONTRIBUTING.md`.
 
 ### Deprecated
 
 ### Removed
 
+- `lib/ruby-openid2.rb` is no longer shipped by this gem; it moved to the
+  `ruby-openid2` wrapper gem.
+
+- kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
+  and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
+  Vulnerability Reporting.
+
 ### Fixed
+
+- Ruby 4.0: declare `logger` and `rexml` as runtime dependencies, and stop
+  using `CGI.parse` (removed from Ruby 4.0's default `cgi`). Query strings are
+  now parsed with `URI.decode_www_form_component` in `OpenID::Util.parse_query`.
 
 - Documentation typos
 - Documentation in Yard (on RubyDoc.info)
@@ -134,6 +167,20 @@ Please file a bug if you notice a violation of semantic versioning.
   preserving comments and trailing commas during template updates.
 
 - Run the legacy protocol test suite through the standard test harness.
+
+- kettle-jem-template-20261207-002 - Direct-sibling dependency blocks in generated `Gemfile`s indent the nomono bootstrap consistently with the enclosing `if` block; previously only its first line inherited indentation and the rest rendered flush-left, producing `Layout/IndentationConsistency` and `Layout/CommentIndentation` findings.
+
+- kettle-jem-template-20261207-003 - Generated `gemfiles/modular/templating.gemfile` aligns the TSLP requirement branch with the project layout style (indented bodies, aligned `else`/`end`, no space inside hash braces).
+
+- kettle-jem-template-20261207-004 - Generated `gemfiles/modular/style_local.gemfile` no longer ends its `local_gem_requirements` hash with a trailing comma (`Style/TrailingCommaInHashLiteral`).
+
+- kettle-jem-template-20261207-005 - Generated `.simplecov` uses `SimpleCov::Configuration.method_defined?(:cover)`, satisfying RuboCop's `Style/ModuleMemberExistenceCheck`.
+
+- kettle-jem-template-20261209-001 - Materialized every Ruby-series bucket and transitive modular gemfile referenced by static modular loaders (`gemfiles/modular/x_std_libs.gemfile`, `gemfiles/modular/rspec.gemfile`, `gemfiles/modular/runtime_heads.gemfile`, etc.), preventing Dependabot `dependency_file_not_found` errors on static `eval_gemfile` scans.
+
+- kettle-jem-template-20261210-001 - Updated `.github/workflows/perf.yml` to pass HEAD's exact version-file Ruby (`steps.baseline.outputs.head_ruby`) to `setup-ruby-flash`, preventing Duel `c.ruby = :version_file` mismatches from floating minor caches or `mise.toml` task lines.
+
+- kettle-jem-template-20261210-002 - Generated env-switched direct-sibling `eval_nomono_gems` wiring into `Appraisal.root.gemfile` (guarded by `!respond_to?(:generator_only)` so Appraisal2 skips it), allowing Bundler updates on `Appraisal.root.gemfile` to resolve unreleased sibling gems when `<FAMILY>_DEV` is set.
 
 ### Security
 

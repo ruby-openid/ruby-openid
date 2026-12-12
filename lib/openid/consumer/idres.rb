@@ -138,11 +138,7 @@ module OpenID
 
       def verify_return_to_args(msg_return_to)
         return_to_parsed_query = {}
-        unless msg_return_to.query.nil?
-          CGI.parse(msg_return_to.query).each_pair do |k, vs|
-            return_to_parsed_query[k] = vs[0]
-          end
-        end
+        return_to_parsed_query = Util.parse_query(msg_return_to.query) unless msg_return_to.query.nil?
         query = @message.to_post_args
         return_to_parsed_query.each_pair do |rt_key, rt_val|
           msg_val = query[rt_key]

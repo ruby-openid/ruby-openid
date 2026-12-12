@@ -24,7 +24,7 @@ Follow these instructions:
 2. Fork the repository
 3. Create your feature branch (`git checkout -b my-new-feature`)
 4. Make some fixes.
-5. Commit your changes (`git commit -am 'Added some feature'`)
+5. Commit your changes (`git commit -am 'feat(core): ✨ add feature'`)
 6. Push to the branch (`git push origin my-new-feature`)
 7. Make sure to add tests for it. This is important, so it doesn't break in a future release.
 8. Create new Pull Request.
@@ -43,6 +43,17 @@ alternate Ruby engines.
   a pull request.
 
 Pushes to the default branch continue to run the configured engine workflows.
+
+## OS platform CI branches
+
+Pull requests run Linux workflows by default. macOS workflows are available by
+branch naming convention so ordinary PRs do not spend CI time on second-tier OS
+platforms.
+
+- Use a branch named `macos/*` or `platforms/*` to run macOS workflows for a
+  pull request.
+
+Pushes to the default branch continue to run the configured platform workflows.
 
 ## Executables vs Rake tasks
 
@@ -95,6 +106,7 @@ Coverage (kettle-soup-cover / SimpleCov)
 - K_SOUP_COV_MIN_LINE: Minimum line coverage threshold (integer, e.g., 100)
 - K_SOUP_COV_MIN_BRANCH: Minimum branch coverage threshold (integer, e.g., 100)
 - K_SOUP_COV_MIN_HARD: Fail the run if thresholds are not met (true/false)
+- K_SOUP_COV_MIN_STRICT: Require 100% line, branch, and method coverage (true/false)
 - K_SOUP_COV_MULTI_FORMATTERS: Enable multiple formatters at once (true/false)
 - K_SOUP_COV_OPEN_BIN: Path to browser opener for HTML (empty disables auto-open)
 - MAX_ROWS: Limit console output rows for simplecov-console (e.g., 1)
@@ -111,6 +123,10 @@ Releasing and signing
   - Not needed on bundler >= 2.7.0, as reproducible builds have become the default.
 
 Git hooks and commit message helpers (exe/kettle-commit-msg)
+
+Start commit subjects with a Conventional Commit prefix followed by a Gitmoji,
+for example `feat(core): ✨ add feature`. Emoji-first subjects remain supported.
+
 - GIT_HOOK_BRANCH_VALIDATE: Branch name validation mode (e.g., `jira`) or `false` to disable
 - GIT_HOOK_FOOTER_APPEND: Append a footer to commit messages when goalie allows (true/false)
 - GIT_HOOK_FOOTER_SENTINEL: Required when footer append is enabled — a unique first-line sentinel to prevent duplicates
@@ -177,7 +193,7 @@ K_SOUP_COV_MIN_HARD=false bundle exec kettle-test spec/path/to/spec.rb
 
 ### Spec organization (required)
 
-- One spec file per class/module. For each class or module under `lib/`, keep all of its unit tests in a single spec file under `spec/` that mirrors the path and file name exactly: `lib/ruby/openid2/my_class.rb` -> `spec/ruby/openid2/my_class_spec.rb`.
+- One spec file per class/module. For each class or module under `lib/`, keep all of its unit tests in a single spec file under `spec/` that mirrors the path and file name exactly: `lib/ruby/openid/my_class.rb` -> `spec/ruby/openid/my_class_spec.rb`.
 - Exception: Integration specs that intentionally span multiple classes. Place these under `spec/integration/` (or a clearly named integration folder), and do not directly mirror a single class. Name them after the scenario, not a class.
 
 ## Lint It
@@ -195,6 +211,8 @@ bundle exec rake rubocop_gradual:autocorrect
 ```
 
 For more detailed information about using RuboCop in this project, please see the [RUBOCOP.md](RUBOCOP.md) guide. This project uses `rubocop_gradual` instead of vanilla RuboCop, which requires specific commands for checking violations.
+
+Kettle Jem resets `.rubocop_gradual.lock` before its post-template autocorrect step. Template and dependency updates, including updates to the `rubocop-lts` suite, can change the applicable cops; the regenerated lock is the current work list, not a preserved baseline.
 
 ### Important: Do not add inline RuboCop disables
 
@@ -215,7 +233,7 @@ Your picture could be here!
 
 Made with [contributors-img][🖐contrib-rocks].
 
-Also see GitLab Contributors: [https://gitlab.com/ruby-openid/ruby-openid2/-/graphs/main][🚎contributors-gl]
+Also see GitLab Contributors: [https://gitlab.com/ruby-openid/ruby-openid/-/graphs/main][🚎contributors-gl]
 
 ## For Maintainers
 
@@ -238,7 +256,8 @@ NOTE: To build without signing the gem set `SKIP_GEM_SIGNING` to any value in th
 3. Run `bundle exec kettle-release`.
 4. Stay awake and monitor the release process for any errors, and answer any prompts.
 
-#### Manual process
+<details markdown="1">
+<summary>Manual process</summary>
 
 1. Run `bin/setup && bin/rake` as a "test, coverage, & linting" sanity check
 2. Update the version number in `version.rb`, and ensure `CHANGELOG.md` reflects changes
@@ -266,50 +285,38 @@ NOTE: To build without signing the gem set `SKIP_GEM_SIGNING` to any value in th
 14. Run `bundle exec rake release` which will create a git tag for the version,
     push git commits and tags, and push the `.gem` file to the gem host configured in the gemspec.
 
-[📜src-gl]: https://gitlab.com/ruby-openid/ruby-openid2
+</details>
 
-[📜src-cb]: https://codeberg.org/ruby-openid/ruby-openid2
+The automated `kettle-release` flow runs the build and release tasks with a
+temporary `BUNDLE_LOCKFILE`. Bundler can rewrite a tracked lockfile while
+reconciling the host platform even after the release lockfile has been
+normalized with `bundle lock --add-platform`; that rewrite trips the clean-tree
+guard in `bundler/gem_tasks`. The disposable lockfile preserves the committed
+release inputs while allowing Bundler's runtime reconciliation. Do not replace
+this with `BUNDLE_FROZEN=true`: frozen mode fails when Bundler needs that
+reconciliation.
 
-[📜src-gh]: https://github.com/ruby-openid/ruby-openid2
-
-[🧪build]: https://github.com/ruby-openid/ruby-openid2/actions
-
-[🤝conduct]: https://github.com/ruby-openid/ruby-openid2/blob/main/CODE_OF_CONDUCT.md
-
+[📜src-gl]: https://gitlab.com/ruby-openid/ruby-openid
+[📜src-cb]: https://codeberg.org/ruby-openid/ruby-openid
+[📜src-gh]: https://github.com/ruby-openid/ruby-openid
+[🧪build]: https://github.com/ruby-openid/ruby-openid/actions
+[🤝conduct]: https://github.com/ruby-openid/ruby-openid/blob/main/CODE_OF_CONDUCT.md
 [🖐contrib-rocks]: https://contrib.rocks
-
-[🖐contributors]: https://github.com/ruby-openid/ruby-openid2/graphs/contributors
-
-[🚎contributors-gl]: https://gitlab.com/ruby-openid/ruby-openid2/-/graphs/main
-
-[🖐contributors-img]: https://contrib.rocks/image?repo=ruby-openid/ruby-openid2
-
+[🖐contributors]: https://github.com/ruby-openid/ruby-openid/graphs/contributors
+[🚎contributors-gl]: https://gitlab.com/ruby-openid/ruby-openid/-/graphs/main
+[🖐contributors-img]: https://contrib.rocks/image?repo=ruby-openid/ruby-openid
 [💎gem-coop]: https://gem.coop
-
 [🔒️rubygems-security-guide]: https://guides.rubygems.org/security/#building-gems
-
 [🔒️rubygems-checksums-pr]: https://github.com/rubygems/rubygems/pull/6022
-
 [🔒️rubygems-guides-pr]: https://github.com/rubygems/guides/pull/325
-
 [💎stone_checksums]: https://github.com/galtzo-floss/stone_checksums
-
 [📗keep-changelog]: https://keepachangelog.com/en/1.0.0/
-
 [📗keep-changelog-img]: https://img.shields.io/badge/keep--a--changelog-1.0.0-FFDD67.svg?style=flat
-
 [📌semver-breaking]: https://github.com/semver/semver/issues/716#issuecomment-869336139
-
 [📌major-versions-not-sacred]: https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html
-
 [🚎appraisal2]: https://github.com/appraisal-rb/appraisal2
-
 [🏃‍♂️runner-tool-cache]: https://github.com/ruby/ruby-builder/releases/tag/toolcache
-
 [✉️discord-invite]: https://discord.gg/3qme4XHNKN
-
 [✉️discord-invite-img]: https://img.shields.io/discord/1373797679469170758?style=flat&logo=discord
-
-[✉️ruby-forum]: https://www.rubyforum.org/tag/ruby-openid
-
+[✉️ruby-forum]: https://www.rubyforum.org/tag/ruby-oauth
 [✉️ruby-forum-img]: https://img.shields.io/discourse/topics?server=https%3A%2F%2Fwww.rubyforum.org&style=flat&logo=discourse&label=Ruby%20Users%20Forum

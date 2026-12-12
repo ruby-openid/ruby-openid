@@ -6,7 +6,7 @@
 # kettle-jem will then preserve content between those markers across template runs.
 # kettle-jem:unfreeze
 
-# ruby-openid2 Rakefile v7.1.45 - 2026-12-03
+# ruby-openid Rakefile v8.0.2 - 2026-12-12
 # Ruby 2.3 (Safe Navigation) or higher required
 #
 # See LICENSE.md for license information.
@@ -30,10 +30,10 @@
 # rake ci:act[opt]                            # Run 'act' with a selected workflow
 # rake coverage                               # Run specs w/ coverage and open results in...
 # rake default                                # Default tasks aggregator
-# rake install                                # Build and install ruby-openid2-1.0.0.gem in...
-# rake install:local                          # Build and install ruby-openid2-1.0.0.gem in...
+# rake install                                # Build and install ruby-openid-1.0.0.gem in...
+# rake install:local                          # Build and install ruby-openid-1.0.0.gem in...
 # rake kettle:jem:install                     # Internal target used by `kettle-jem install`
-# rake kettle:jem:selftest                    # Self-test: template ruby-openid2 against itse...
+# rake kettle:jem:selftest                    # Self-test: template ruby-openid against itse...
 # rake kettle:jem:template                    # Internal target used by scoped `kettle-jem template --only`
 # rake reek                                   # Check for code smells
 # rake reek:update                            # Run reek and store the output into the RE...
@@ -134,6 +134,27 @@ begin
   Kettle::Dev.install_tasks unless Kettle::Dev::RUNNING_AS == "rake"
 rescue LoadError
   warn("NOTE: kettle-dev isn't installed, or is disabled for #{RUBY_VERSION} in the current environment")
+end
+
+### DUPLICATE DRIFT TASKS
+begin
+  require "kettle/drift"
+  Kettle::Drift.install_tasks
+rescue LoadError
+  desc("(stub) kettle:drift:check is unavailable")
+  task("kettle:drift:check") do
+    warn("NOTE: kettle-drift isn't installed, or is disabled for #{RUBY_VERSION} in the current environment")
+  end
+  desc("(stub) kettle:drift:update is unavailable")
+  task("kettle:drift:update") do
+    warn("NOTE: kettle-drift isn't installed, or is disabled for #{RUBY_VERSION} in the current environment")
+  end
+  desc("(stub) kettle:drift:force_update is unavailable")
+  task("kettle:drift:force_update") do
+    warn("NOTE: kettle-drift isn't installed, or is disabled for #{RUBY_VERSION} in the current environment")
+  end
+  desc("(stub) kettle:drift is unavailable")
+  task("kettle:drift" => "kettle:drift:update")
 end
 
 ### TEMPLATING TASKS
