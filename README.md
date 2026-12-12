@@ -20,10 +20,8 @@ consumer and server APIs, discovery, association management, stores, and the
 SReg, Attribute Exchange, PAPE, OAuth, and UI extensions for OpenID 1.x/2.0.
 
 Use it directly when a framework adapter is not appropriate, or use
-`rack-openid2` and `open_id_authentication` for Rack and Rails integration.
+`rack-openid` and `open_id_authentication` for Rack and Rails integration.
 This project implements OpenID, not OpenID Connect (OIDC).
-
-## ✨ Installation
 
 > [!NOTE]
 > `ruby-openid` is the canonical gem again. From 3.2.0 on, `ruby-openid2` is only a thin
@@ -34,6 +32,8 @@ This project implements OpenID, not OpenID Connect (OIDC).
 > ```
 >
 > No code changes are needed: the namespace (`OpenID`) and require paths are unchanged.
+
+## ✨ Installation
 
 Install the gem and add to the application's Gemfile by executing:
 
