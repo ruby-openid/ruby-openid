@@ -24,6 +24,12 @@ Please file a bug if you notice a violation of semantic versioning.
   `ruby-openid/ruby-openid`. `ruby-openid2` becomes a thin wrapper gem, built
   from `fwd/ruby-openid2/`, that depends on `ruby-openid`.
 
+### Fixed
+
+- Ruby 4.0: declare `logger` and `rexml` as runtime dependencies, and stop
+  using `CGI.parse` (removed from Ruby 4.0's default `cgi`). Query strings are
+  now parsed with `URI.decode_www_form_component` in `OpenID::Util.parse_query`.
+
 ### Removed
 
 - `lib/ruby-openid2.rb` is no longer shipped by this gem; it moved to the
