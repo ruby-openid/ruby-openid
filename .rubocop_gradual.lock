@@ -54,16 +54,16 @@
     [54, 62, 1, "Style/LineEndConcatenation: Use `\\` instead of `+` to concatenate multiline strings.", 177550],
     [70, 5, 3, "Lint/IneffectiveAccessModifier: `private` (on line 45) does not make singleton methods private. Use `private_class_method` or `private` inside a `class << self` block instead.", 193404514]
   ],
-  "lib/openid/extensions/ax.rb:3931824426": [
-    [188, 33, 2, "Style/AndOr: Use `||` instead of `or`.", 5861240],
-    [199, 25, 2, "Style/AndOr: Use `||` instead of `or`.", 5861240],
-    [220, 19, 7, "Style/SlicingWithRange: Prefer `[5..]` over `[5..-1]`.", 1292445706],
-    [334, 19, 7, "Style/SlicingWithRange: Prefer `[5..]` over `[5..-1]`.", 1292445706],
-    [440, 52, 3, "Style/AndOr: Use `&&` instead of `and`.", 193409806],
-    [457, 23, 30, "Style/SafeNavigation: Use safe navigation (`&.`) instead of checking if an object exists before calling the method.", 1808039685],
-    [502, 34, 2, "Style/AndOr: Use `||` instead of `or`.", 5861240],
-    [526, 82, 3, "Style/AndOr: Use `&&` instead of `and`.", 193409806],
-    [547, 58, 3, "Style/AndOr: Use `&&` instead of `and`.", 193409806]
+  "lib/openid/extensions/ax.rb:46466292": [
+    [183, 33, 2, "Style/AndOr: Use `||` instead of `or`.", 5861240],
+    [194, 25, 2, "Style/AndOr: Use `||` instead of `or`.", 5861240],
+    [215, 19, 7, "Style/SlicingWithRange: Prefer `[5..]` over `[5..-1]`.", 1292445706],
+    [329, 19, 7, "Style/SlicingWithRange: Prefer `[5..]` over `[5..-1]`.", 1292445706],
+    [435, 52, 3, "Style/AndOr: Use `&&` instead of `and`.", 193409806],
+    [452, 23, 30, "Style/SafeNavigation: Use safe navigation (`&.`) instead of checking if an object exists before calling the method.", 1808039685],
+    [497, 34, 2, "Style/AndOr: Use `||` instead of `or`.", 5861240],
+    [521, 82, 3, "Style/AndOr: Use `&&` instead of `and`.", 193409806],
+    [542, 58, 3, "Style/AndOr: Use `&&` instead of `and`.", 193409806]
   ],
   "lib/openid/extensions/pape.rb:2189790188": [
     [63, 9, 121, "Style/SafeNavigation: Use safe navigation (`&.`) instead of checking if an object exists before calling the method.", 1451264569],

@@ -25,16 +25,6 @@ This project implements OpenID, not OpenID Connect (OIDC).
 
 ## ✨ Installation
 
-> [!NOTE]
-> `ruby-openid` is the canonical gem again. From 3.2.0 on, `ruby-openid2` is only a thin
-> wrapper that depends on `ruby-openid`. If you use `ruby-openid2`, switch with:
->
-> ```console
-> bundle remove ruby-openid2 && bundle add ruby-openid
-> ```
->
-> No code changes are needed: the namespace (`OpenID`) and require paths are unchanged.
-
 Install the gem and add to the application's Gemfile by executing:
 
 ```console
@@ -87,6 +77,14 @@ redirect_to request.redirect_url("https://example.test/openid/callback")
 On the callback request, pass the provider response back to the consumer and
 handle the resulting `OpenID::Consumer::Response` according to its status.
 
+## 🏢 Corporate Sponsorship
+
+<!-- kettle-sponsors:cards:start -->
+<!-- kettle-sponsors:cards:end -->
+
+**If you're working in a company that's making significant use of ruby-openid tools we'd
+appreciate it if you suggest to your company to become a ruby-openid sponsor.**
+
 ## 💡 Info you can shake a stick at
 
 | Tokens to Remember | [![Gem name][⛳️name-img]][⛳️gem-name] [![Gem namespace][⛳️namespace-img]][⛳️gem-namespace] |
@@ -99,7 +97,7 @@ handle the resulting `OpenID::Consumer::Response` according to its status.
 | Support & Community | [![Join Me on Daily.dev's RubyFriends][✉️ruby-friends-img]][✉️ruby-friends] [![Get help from RubyForum][✉️ruby-forum-img]][✉️ruby-forum] [![Live Chat on Discord][✉️discord-invite-img-ftb]][✉️discord-invite] [![Get help from me on Upwork][👨🏼‍🏫expsup-upwork-img]][👨🏼‍🏫expsup-upwork] [![Get help from me on Codementor][👨🏼‍🏫expsup-codementor-img]][👨🏼‍🏫expsup-codementor] |
 | Source | [![Source on GitLab.com][📜src-gl-img]][📜src-gl] [![Source on CodeBerg.org][📜src-cb-img]][📜src-cb] [![Source on GitHub.com][📜src-gh-img]][📜src-gh] [![The best SHA: dQw4w9WgXcQ!][🧮kloc-img]][🧮kloc] |
 | Documentation | [![Current release on RubyDoc.info][📜docs-cr-rd-img]][🚎yard-current] [![YARD on Galtzo.com][📜docs-head-rd-img]][🚎yard-head] [![Maintainer Blog][🚂maint-blog-img]][🚂maint-blog] [![GitLab Wiki][📜gl-wiki-img]][📜gl-wiki] [![GitHub Wiki][📜gh-wiki-img]][📜gh-wiki] |
-| Compliance | [![License: Ruby OR Apache Software License 2.0][📄license-img]][📄license] [![Apache license compatibility: Unknown][📄license-compat-img]][📄license-compat] [![📄ilo-declaration-img]][📄ilo-declaration] [![Security Policy][🔐security-img]][🔐security] [![Contributor Covenant 2.1][🪇conduct-img]][🪇conduct] [![SemVer 2.0.0][📌semver-img]][📌semver] |
+| Compliance | [![License: Ruby OR Apache Software License 2.0][📄license-img]][📄license] [![Apache license compatibility: Unknown][📄license-compat-img]][📄license-compat] [![📄ilo-declaration-img]][📄ilo-declaration] [![Security Policy][🔐security-img]][🔐security] [![Contributor Covenant 3.0][🪇conduct-img]][🪇conduct] [![SemVer 2.0.0][📌semver-img]][📌semver] |
 | Style | [![Enforced Code Style Linter][💎rlts-img]][💎rlts] [![Keep-A-Changelog 1.0.0][📗keep-changelog-img]][📗keep-changelog] [![Gitmoji Commits][📌gitmoji-img]][📌gitmoji] [![Compatibility appraised by: appraisal2][💎appraisal2-img]][💎appraisal2] |
 | Maintainer 🎖️ | [![Follow Me on LinkedIn][💖🖇linkedin-img]][💖🖇linkedin] [![Follow Me on Ruby.Social][💖🐘ruby-mast-img]][💖🐘ruby-mast] [![Follow Me on Bluesky][💖🦋bluesky-img]][💖🦋bluesky] [![Contact Maintainer][🚂maint-contact-img]][🚂maint-contact] [![My technical writing][💖💁🏼‍♂️devto-img]][💖💁🏼‍♂️devto] |
 | `...` 💖 | [![Find Me on WellFound:][💖✌️wellfound-img]][💖✌️wellfound] [![Find Me on CrunchBase][💖💲crunchbase-img]][💖💲crunchbase] [![My LinkTree][💖🌳linktree-img]][💖🌳linktree] [![More About Me][💖💁🏼‍♂️aboutme-img]][💖💁🏼‍♂️aboutme] [🧊][💖🧊berg] [🐙][💖🐙hub] [🛖][💖🛖hut] [🧪][💖🧪lab] |
@@ -155,10 +153,6 @@ I've summarized my thoughts in [this blog post](https://dev.to/galtzo/hostile-ta
 
 ### Enterprise Support
 
-[![Lifted through Tidelift](https://tidelift.com/badges/package/rubygems/ruby-openid)][🏙️entsup-tidelift-sonar]
-
-Lifted through Tidelift, part of [Sonar][🏙️entsup-tidelift-sonar].
-
 For enterprise support from the maintainer, use [Upwork][👨🏼‍🏫expsup-upwork] or [CodeMentor][👨🏼‍🏫expsup-codementor].
 
 Other support channels:
@@ -199,7 +193,7 @@ See [CONTRIBUTING.md][🤝contributing].
 ### 🪇 Code of Conduct
 
 Everyone interacting with this project's codebases, issue trackers,
-chat rooms and mailing lists agrees to follow the [![Contributor Covenant 2.1][🪇conduct-img]][🪇conduct].
+chat rooms and mailing lists agrees to follow the [![Contributor Covenant 3.0][🪇conduct-img]][🪇conduct].
 
 ## 🌈 Contributors
 
@@ -249,16 +243,23 @@ See [LICENSE.md][📄license] for the official copyright notice.
 <details markdown="1">
 <summary>Copyright holders</summary>
 
+- Copyright (c) 2005-2006 Josh Hoyt
 - Copyright (c) 2005-2009 tailor
-- Copyright (c) 2006 Josh Hoyt
+- Copyright (c) 2006 Brian Ellin
+- Copyright (c) 2006, 2008-2010 Carl Howells
+- Copyright (c) 2006-2008 Kevin Turner
 - Copyright (c) 2007-2008 http://j3h.us/
-- Copyright (c) 2007-2008 Kevin Turner
-- Copyright (c) 2008-2010 Carl Howells
+- Copyright (c) 2007 Kevin Turner http://kevin.janrain.com/
+- Copyright (c) 2010 Brian Alexander
 - Copyright (c) 2010 dbloete
+- Copyright (c) 2010 Igor Russkih
 - Copyright (c) 2010 Kouhei Sutou
 - Copyright (c) 2010 Lilli
 - Copyright (c) 2010 Mike Mell
+- Copyright (c) 2011 Doug Puchalski
+- Copyright (c) 2011 Marty Zalega
 - Copyright (c) 2011 mcary
+- Copyright (c) 2011 Narihiro Nakamura
 - Copyright (c) 2011-2012 nov matake
 - Copyright (c) 2011 Steven Davidovitz
 - Copyright (c) 2011 Tom Quackenbush
@@ -266,24 +267,40 @@ See [LICENSE.md][📄license] for the official copyright notice.
 - Copyright (c) 2012-2015 Dennis Reimann
 - Copyright (c) 2012, 2014 grosser
 - Copyright (c) 2013 Akira Matsuda
+- Copyright (c) 2013 Ary Borenszweig
+- Copyright (c) 2013 Jordan Phillips
+- Copyright (c) 2013 Jordi Massaguer Pla
 - Copyright (c) 2013 Kendall Buchanan
 - Copyright (c) 2013 Kenichi Kamiya
 - Copyright (c) 2013 Marcel M. Cary
 - Copyright (c) 2013 Mike Dillon
-- Copyright (c) 2013, 2018-2019 Tobias Haagen Michaelsen
+- Copyright (c) 2013, 2015, 2017-2019 Tobias Haagen Michaelsen
+- Copyright (c) 2013 Zaid
 - Copyright (c) 2013 Zaid Zawaideh
+- Copyright (c) 2014 Erik Gustavson
+- Copyright (c) 2014 jeaye
 - Copyright (c) 2014 Ken Dreyer
 - Copyright (c) 2014 ppretorius
-- Copyright (c) 2014 tsukasaoishi
+- Copyright (c) 2014 Tom Hughes
+- Copyright (c) 2014 Tsukasa OISHI
 - Copyright (c) 2014 vivek
+- Copyright (c) 2015 Edith Au
+- Copyright (c) 2017 binjie.zhou
+- Copyright (c) 2017 Holger Just
 - Copyright (c) 2017 Kazuhiro Serizawa
 - Copyright (c) 2018 Abraham Sangha
 - Copyright (c) 2018 IanAtLooker
+- Copyright (c) 2018 Nicolas Leger
+- Copyright (c) 2018 r7kamura
+- Copyright (c) 2019 Johan Tell
 - Copyright (c) 2019 Olle Jonsson
+- Copyright (c) 2019 pavel
 - Copyright (c) 2019 Utkarsh Gupta
 - Copyright (c) 2019 Vadim Shaulski
 - Copyright (c) 2020 Randy Ebersole
+- Copyright (c) 2021 tsaitgaist
 - Copyright (c) 2024-2026 Peter H. Boling
+- Copyright (c) 2025 Annibelle Boling
 
 </details>
 
@@ -293,24 +310,24 @@ Many parts of this project are actively managed by a [kettle-jem](https://github
 
 If this project helps you, please consider supporting the maintainer. This is not gated on the project's license; it appears in every README:
 
-[![Sponsor ruby-oauth/ruby-openid on Open Source Collective][🖇osc-all-bottom-img]][🖇osc] 💌 [![Sponsor me on GitHub Sponsors][🖇sponsor-bottom-img]][🖇sponsor] 💌 [![Sponsor me on Liberapay][⛳liberapay-bottom-img]][⛳liberapay] 💌 [![Donate on PayPal][🖇paypal-bottom-img]][🖇paypal] 💌 [![Buy me a coffee][🖇buyme-small-img]][🖇buyme] 💌 [![Donate at ko-fi.com][🖇kofi-img]][🖇kofi]
+[![Sponsor ruby-openid/ruby-openid on Open Source Collective][🖇osc-all-bottom-img]][🖇osc] 💌 [![Sponsor me on GitHub Sponsors][🖇sponsor-bottom-img]][🖇sponsor] 💌 [![Sponsor me on Liberapay][⛳liberapay-bottom-img]][⛳liberapay] 💌 [![Donate on PayPal][🖇paypal-bottom-img]][🖇paypal] 💌 [![Buy me a coffee][🖇buyme-small-img]][🖇buyme] 💌 [![Donate at ko-fi.com][🖇kofi-img]][🖇kofi]
 
 Thanks for RTFM. ☺️
 
 [⛳liberapay-img]: https://img.shields.io/liberapay/goal/pboling.svg?logo=liberapay&color=a51611&style=flat
 [⛳liberapay-bottom-img]: https://img.shields.io/liberapay/goal/pboling.svg?style=for-the-badge&logo=liberapay&color=a51611
 [⛳liberapay]: https://liberapay.com/pboling/donate
-[🖇osc-all-img]: https://img.shields.io/opencollective/all/ruby-oauth
-[🖇osc-sponsors-img]: https://img.shields.io/opencollective/sponsors/ruby-oauth
-[🖇osc-backers-img]: https://img.shields.io/opencollective/backers/ruby-oauth
-[🖇osc-backers]: https://opencollective.com/ruby-oauth#backer
-[🖇osc-backers-i]: https://opencollective.com/ruby-oauth/backers/badge.svg?style=flat
-[🖇osc-sponsors]: https://opencollective.com/ruby-oauth#sponsor
-[🖇osc-sponsors-i]: https://opencollective.com/ruby-oauth/sponsors/badge.svg?style=flat
-[🖇osc-all-bottom-img]: https://img.shields.io/opencollective/all/ruby-oauth?style=for-the-badge
-[🖇osc-sponsors-bottom-img]: https://img.shields.io/opencollective/sponsors/ruby-oauth?style=for-the-badge
-[🖇osc-backers-bottom-img]: https://img.shields.io/opencollective/backers/ruby-oauth?style=for-the-badge
-[🖇osc]: https://opencollective.com/ruby-oauth
+[🖇osc-all-img]: https://img.shields.io/opencollective/all/ruby-openid
+[🖇osc-sponsors-img]: https://img.shields.io/opencollective/sponsors/ruby-openid
+[🖇osc-backers-img]: https://img.shields.io/opencollective/backers/ruby-openid
+[🖇osc-backers]: https://opencollective.com/ruby-openid#backer
+[🖇osc-backers-i]: https://opencollective.com/ruby-openid/backers/badge.svg?style=flat
+[🖇osc-sponsors]: https://opencollective.com/ruby-openid#sponsor
+[🖇osc-sponsors-i]: https://opencollective.com/ruby-openid/sponsors/badge.svg?style=flat
+[🖇osc-all-bottom-img]: https://img.shields.io/opencollective/all/ruby-openid?style=for-the-badge
+[🖇osc-sponsors-bottom-img]: https://img.shields.io/opencollective/sponsors/ruby-openid?style=for-the-badge
+[🖇osc-backers-bottom-img]: https://img.shields.io/opencollective/backers/ruby-openid?style=for-the-badge
+[🖇osc]: https://opencollective.com/ruby-openid
 [🖇sponsor-img]: https://img.shields.io/badge/Sponsor_Me!-pboling.svg?style=social&logo=github
 [🖇sponsor-bottom-img]: https://img.shields.io/badge/Sponsor_Me!-pboling-blue?style=for-the-badge&logo=github
 [🖇sponsor]: https://github.com/sponsors/pboling
@@ -336,7 +353,7 @@ Thanks for RTFM. ☺️
 [⛳️gem-namespace]: https://github.com/ruby-openid/ruby-openid
 [⛳️namespace-img]: https://img.shields.io/badge/namespace-OpenID-3C2D2D.svg?style=square&logo=ruby&logoColor=white
 [⛳️gem-name]: https://clickgems.clickhouse.com/dashboard/ruby-openid
-[⛳️name-img]: https://img.shields.io/badge/name-ruby--openid2-3C2D2D.svg?style=square&logo=rubygems&logoColor=red
+[⛳️name-img]: https://img.shields.io/badge/name-ruby--openid-3C2D2D.svg?style=square&logo=rubygems&logoColor=red
 [⛳️tag-img]: https://img.shields.io/github/tag/ruby-openid/ruby-openid.svg
 [⛳️tag]: https://github.com/ruby-openid/ruby-openid/releases
 [🚂maint-blog]: http://www.railsbling.com/tags/ruby-openid
@@ -363,7 +380,6 @@ Thanks for RTFM. ☺️
 [💖🐙hub]: https://github.org/pboling
 [💖🛖hut]: https://sr.ht/~galtzo/
 [💖🧪lab]: https://gitlab.com/pboling
-[🏙️entsup-tidelift-sonar]: https://blog.tidelift.com/tidelift-joins-sonar
 [👨🏼‍🏫expsup-upwork]: https://www.upwork.com/freelancers/~014942e9b056abdf86?mp_source=share
 [👨🏼‍🏫expsup-upwork-img]: https://img.shields.io/badge/UpWork-13544E?style=for-the-badge&logo=Upwork&logoColor=white
 [👨🏼‍🏫expsup-codementor]: https://www.codementor.io/peterboling?utm_source=github&utm_medium=button&utm_term=peterboling&utm_campaign=github
@@ -447,7 +463,7 @@ Thanks for RTFM. ☺️
 [🖐contributors-img]: https://contrib.rocks/image?repo=ruby-openid/ruby-openid
 [🚎contributors-gl]: https://gitlab.com/ruby-openid/ruby-openid/-/graphs/main
 [🪇conduct]: https://github.com/ruby-openid/ruby-openid/blob/main/CODE_OF_CONDUCT.md
-[🪇conduct-img]: https://img.shields.io/badge/Contributor_Covenant-2.1-259D6C.svg
+[🪇conduct-img]: https://img.shields.io/badge/Contributor_Covenant-3.0-259D6C.svg
 [📌pvc]: http://guides.rubygems.org/patterns/#pessimistic-version-constraint
 [📌semver]: https://semver.org/spec/v2.0.0.html
 [📌semver-img]: https://img.shields.io/badge/semver-2.0.0-259D6C.svg?style=flat
@@ -459,7 +475,7 @@ Thanks for RTFM. ☺️
 [📌gitmoji]: https://gitmoji.dev
 [📌gitmoji-img]: https://img.shields.io/badge/gitmoji_commits-%20%F0%9F%98%9C%20%F0%9F%98%8D-34495e.svg?style=flat-square
 [🧮kloc]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
-[🧮kloc-img]: https://img.shields.io/badge/KLOC-3.834-FFDD67.svg?style=for-the-badge&logo=YouTube&logoColor=blue
+[🧮kloc-img]: https://img.shields.io/badge/KLOC-3.832-FFDD67.svg?style=for-the-badge&logo=YouTube&logoColor=blue
 [🔐security]: https://github.com/ruby-openid/ruby-openid/blob/main/SECURITY.md
 [🔐security-img]: https://img.shields.io/badge/security-policy-259D6C.svg?style=flat
 [📄copyright-notice-explainer]: https://opensource.stackexchange.com/questions/5778/why-do-licenses-such-as-the-mit-license-specify-a-single-year
@@ -484,6 +500,7 @@ Thanks for RTFM. ☺️
 [💎d-in-dvcs]: https://railsbling.com/posts/dvcs/put_the_d_in_dvcs/
 
 <!-- kettle-jem:metadata:start -->
+
 | Field | Value |
 |---|---|
 | Package | ruby-openid |
@@ -491,5 +508,6 @@ Thanks for RTFM. ☺️
 | Homepage | https://github.com/ruby-openid/ruby-openid |
 | Source | https://github.com/ruby-openid/ruby-openid |
 | License | `Ruby` OR `Apache Software License 2.0` |
-| Funding | https://github.com/sponsors/pboling, https://ko-fi.com/pboling, https://liberapay.com/pboling/donate, https://opencollective.com/ruby-oauth, https://thanks.dev/gh/pboling, https://www.buymeacoffee.com/pboling |
+| Funding | https://github.com/sponsors/pboling, https://ko-fi.com/pboling, https://liberapay.com/pboling/donate, https://opencollective.com/ruby-openid, https://thanks.dev/gh/pboling, https://www.buymeacoffee.com/pboling |
+
 <!-- kettle-jem:metadata:end -->
