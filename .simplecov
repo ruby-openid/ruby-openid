@@ -1,7 +1,7 @@
 # kettle-jem:freeze
-# To retain chunks of comments & code during ruby-openid2 templating:
+# To retain chunks of comments & code during ruby-openid templating:
 # Wrap custom sections with freeze markers (e.g., as above and below this comment chunk).
-# ruby-openid2 will then preserve content between those markers across template runs.
+# ruby-openid will then preserve content between those markers across template runs.
 # kettle-jem:unfreeze
 
 # Minimum coverage thresholds are set by kettle-soup-cover.

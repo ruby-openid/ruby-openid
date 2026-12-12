@@ -215,7 +215,7 @@ Your picture could be here!
 
 Made with [contributors-img][🖐contrib-rocks].
 
-Also see GitLab Contributors: [https://gitlab.com/ruby-openid/ruby-openid2/-/graphs/main][🚎contributors-gl]
+Also see GitLab Contributors: [https://gitlab.com/ruby-openid/ruby-openid/-/graphs/main][🚎contributors-gl]
 
 ## For Maintainers
 
@@ -266,23 +266,23 @@ NOTE: To build without signing the gem set `SKIP_GEM_SIGNING` to any value in th
 14. Run `bundle exec rake release` which will create a git tag for the version,
     push git commits and tags, and push the `.gem` file to the gem host configured in the gemspec.
 
-[📜src-gl]: https://gitlab.com/ruby-openid/ruby-openid2
+[📜src-gl]: https://gitlab.com/ruby-openid/ruby-openid
 
-[📜src-cb]: https://codeberg.org/ruby-openid/ruby-openid2
+[📜src-cb]: https://codeberg.org/ruby-openid/ruby-openid
 
-[📜src-gh]: https://github.com/ruby-openid/ruby-openid2
+[📜src-gh]: https://github.com/ruby-openid/ruby-openid
 
-[🧪build]: https://github.com/ruby-openid/ruby-openid2/actions
+[🧪build]: https://github.com/ruby-openid/ruby-openid/actions
 
-[🤝conduct]: https://github.com/ruby-openid/ruby-openid2/blob/main/CODE_OF_CONDUCT.md
+[🤝conduct]: https://github.com/ruby-openid/ruby-openid/blob/main/CODE_OF_CONDUCT.md
 
 [🖐contrib-rocks]: https://contrib.rocks
 
-[🖐contributors]: https://github.com/ruby-openid/ruby-openid2/graphs/contributors
+[🖐contributors]: https://github.com/ruby-openid/ruby-openid/graphs/contributors
 
-[🚎contributors-gl]: https://gitlab.com/ruby-openid/ruby-openid2/-/graphs/main
+[🚎contributors-gl]: https://gitlab.com/ruby-openid/ruby-openid/-/graphs/main
 
-[🖐contributors-img]: https://contrib.rocks/image?repo=ruby-openid/ruby-openid2
+[🖐contributors-img]: https://contrib.rocks/image?repo=ruby-openid/ruby-openid
 
 [💎gem-coop]: https://gem.coop
 

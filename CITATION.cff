@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "ruby-openid2"
+title: "ruby-openid"
 message: >-
   If you use this work and you want to cite it,
   then you can use the metadata from this file.
@@ -12,9 +12,9 @@ authors:
     orcid: 'https://orcid.org/0009-0008-8519-441X'
 identifiers:
   - type: url
-    value: 'https://github.com/ruby-openid/ruby-openid2'
-    description: "ruby-openid2"
-repository-code: 'https://github.com/ruby-openid/ruby-openid2'
+    value: 'https://github.com/ruby-openid/ruby-openid'
+    description: "ruby-openid"
+repository-code: 'https://github.com/ruby-openid/ruby-openid'
 abstract: >-
-  ruby-openid2
+  ruby-openid
 license: See license file

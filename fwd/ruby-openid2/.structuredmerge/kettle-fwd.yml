@@ -1,0 +1,11 @@
+# kettle-fwd configuration (hand-written reference; kettle-fwd must reproduce this gem).
+fwd_gem: ruby-openid2
+canonical_gem: ruby-openid
+canonical_requirement: "~> 3.2"
+canonical_entrypoint: ruby-openid
+namespaces: []
+require_paths: auto
+executables: auto
+post_install_message: true
+runtime_warning: false
+tag_prefix: "ruby-openid2/"

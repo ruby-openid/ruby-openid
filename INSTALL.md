@@ -1,18 +1,18 @@
-# Ruby OpenID2 Library Installation
+# Ruby OpenID Library Installation
 
 ## Install as a gem
 
-`ruby-openid2` is distributed on [RubyGems](https://rubygems.org/).
+`ruby-openid` is distributed on [RubyGems](https://rubygems.org/).
 Install it:
 
-    gem install ruby-openid2
+    gem install ruby-openid
 
 ## Testing the Installation
 
 Make sure everything installed ok:
 
     $> irb
-    irb$> require "ruby-openid2"
+    irb$> require "ruby-openid"
     => true
 
 ## Next steps

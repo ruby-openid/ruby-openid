@@ -18,6 +18,17 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ## [Unreleased]
 
+### Changed
+
+- The gem is published as `ruby-openid` again (3.2.0+); the repository is now
+  `ruby-openid/ruby-openid`. `ruby-openid2` becomes a thin wrapper gem, built
+  from `fwd/ruby-openid2/`, that depends on `ruby-openid`.
+
+### Removed
+
+- `lib/ruby-openid2.rb` is no longer shipped by this gem; it moved to the
+  `ruby-openid2` wrapper gem.
+
 ### Added
 
 - Improved Documentation

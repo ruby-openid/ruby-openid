@@ -22,14 +22,14 @@ gem_version =
   end
 
 Gem::Specification.new do |spec|
-  spec.name = "ruby-openid2"
+  spec.name = "ruby-openid"
   spec.version = gem_version
   spec.authors = ["tailor", "Josh Hoyt", "http://j3h.us/", "Kevin Turner", "Carl Howells", "dbloete", "Kouhei Sutou", "Lilli", "Mike Mell", "mcary", "nov matake", "Steven Davidovitz", "Tom Quackenbush", "Cal Heldenbrand", "Dennis Reimann", "grosser", "Akira Matsuda", "Kendall Buchanan", "Kenichi Kamiya", "Marcel M. Cary", "Mike Dillon", "Tobias Haagen Michaelsen", "Zaid Zawaideh", "Ken Dreyer", "ppretorius", "tsukasaoishi", "vivek", "Kazuhiro Serizawa", "Abraham Sangha", "IanAtLooker", "Olle Jonsson", "Utkarsh Gupta", "Vadim Shaulski", "Randy Ebersole", "Peter H. Boling"]
   spec.email = ["floss@galtzo.com"]
 
   spec.summary = "🪪 A library for consuming and serving OpenID identities."
   spec.description = "🪪 A library for consuming and serving OpenID identities."
-  spec.homepage = "https://github.com/ruby-openid/ruby-openid2"
+  spec.homepage = "https://github.com/ruby-openid/ruby-openid"
   spec.licenses = ["Ruby", "Apache Software License 2.0"]
   spec.required_ruby_version = ">= 2.7.0"
 
@@ -51,7 +51,7 @@ Gem::Specification.new do |spec|
     end
   end
 
-  spec.metadata["homepage_uri"] = "https://ruby-openid2.galtzo.com"
+  spec.metadata["homepage_uri"] = "https://ruby-openid.galtzo.com"
   spec.metadata["source_code_uri"] = "#{spec.homepage}/tree/v#{spec.version}"
   spec.metadata["changelog_uri"] = "#{spec.homepage}/blob/v#{spec.version}/CHANGELOG.md"
   spec.metadata["bug_tracker_uri"] = "#{spec.homepage}/issues"
@@ -81,7 +81,7 @@ Gem::Specification.new do |spec|
     CHANGELOG.md
     LICENSE.md
     README.md
-    sig/ruby/openid2.rbs
+    sig/openid.rbs
   ].select { |path| File.exist?(File.join(gemspec_root, path)) }
 
   # Specify which files are part of the released package.

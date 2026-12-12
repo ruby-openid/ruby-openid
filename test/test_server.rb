@@ -7,7 +7,7 @@ require_relative "testutil"
 require_relative "util"
 
 # this library
-require "ruby-openid2"
+require "ruby-openid"
 require "openid/server"
 require "openid/cryptutil"
 require "openid/association"

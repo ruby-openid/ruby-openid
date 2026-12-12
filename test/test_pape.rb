@@ -2,7 +2,7 @@
 require_relative "test_helper"
 
 # this library
-require "ruby-openid2"
+require "ruby-openid"
 require "openid/extensions/pape"
 require "openid/message"
 require "openid/server"

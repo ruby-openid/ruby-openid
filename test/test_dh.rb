@@ -3,7 +3,7 @@ require_relative "test_helper"
 require_relative "testutil"
 
 # this library
-require "ruby-openid2"
+require "ruby-openid"
 require "openid/dh"
 
 module OpenID
