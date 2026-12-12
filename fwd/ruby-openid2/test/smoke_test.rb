@@ -2,11 +2,10 @@
 
 # Run from the repo root: ruby -Ilib -Ifwd/ruby-openid2/lib fwd/ruby-openid2/test/smoke_test.rb
 require "minitest/autorun"
+require "ruby-openid2"
 
 class RubyOpenid2SmokeTest < Minitest::Test
   def test_require_loads_canonical_gem
-    require "ruby-openid2"
-
     assert defined?(OpenID::Consumer)
     assert_equal "3.2.0", OpenID::VERSION
   end
