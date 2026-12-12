@@ -81,7 +81,7 @@ Gem::Specification.new do |spec|
     CHANGELOG.md
     LICENSE.md
     README.md
-    sig/ruby/openid.rbs
+    sig/openid.rbs
   ].select { |path| File.exist?(File.join(gemspec_root, path)) }
 
   # Specify which files are part of the released package.
@@ -116,6 +116,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   # Utilities
+  # Former default/bundled gems (no longer loadable without a dependency on Ruby 4.0)
   spec.add_dependency("logger", ">= 1.4")                                  # ruby >= 2.3.0
   spec.add_dependency("rexml", ">= 3.2.5")                                 # ruby >= 2.5.0
   spec.add_dependency("version_gem", "~> 1.1", ">= 1.1.17")              # ruby >= 2.2.0

@@ -25,6 +25,16 @@ This project implements OpenID, not OpenID Connect (OIDC).
 
 ## ✨ Installation
 
+> [!NOTE]
+> `ruby-openid` is the canonical gem again. From 3.2.0 on, `ruby-openid2` is only a thin
+> wrapper that depends on `ruby-openid`. If you use `ruby-openid2`, switch with:
+>
+> ```console
+> bundle remove ruby-openid2 && bundle add ruby-openid
+> ```
+>
+> No code changes are needed: the namespace (`OpenID`) and require paths are unchanged.
+
 Install the gem and add to the application's Gemfile by executing:
 
 ```console
@@ -231,7 +241,7 @@ See [CHANGELOG.md][📌changelog] for a list of releases.
 
 ## 📄 License
 
-The gem is available under the following licenses: [Ruby](https://github.com/ruby-openid/ruby-openid/blob/main/Ruby.md), [Apache Software License 2.0](https://github.com/ruby-openid/ruby-openid/blob/main/Apache Software License 2.0.md).
+The gem is available under the following licenses: [Ruby](https://github.com/ruby-openid/ruby-openid/blob/main/Ruby.md), [Apache Software License 2.0](https://github.com/ruby-openid/ruby-openid/blob/main/Apache%20Software%20License%202.0.md).
 See [LICENSE.md][📄license] for details.
 
 If none of the available licenses suit your use case, please [contact us](mailto:floss@galtzo.com) to discuss a custom commercial license.
