@@ -9,7 +9,7 @@
 ## Security contact information
 
 To report a security vulnerability, please use
-[GitHub Private Vulnerability Reporting](https://github.com/ruby-openid/ruby-openid/security/advisories/new).
+[GitHub Private Vulnerability Reporting](https://github.com/ruby-openid/ruby-openid2/security/advisories/new).
 GitHub will coordinate the fix and disclosure privately with the maintainers.
 
 ## Additional Support

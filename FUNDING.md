@@ -24,7 +24,7 @@ Many paths lead to being a sponsor or a backer of this project. Are you on such 
 [🖇paypal]: https://www.paypal.com/paypalme/peterboling
 [✉️discord-invite]: https://discord.gg/3qme4XHNKN
 [✉️discord-invite-img]: https://img.shields.io/discord/1373797679469170758?style=flat
-[✉️ruby-forum]: https://www.rubyforum.org/tag/ruby-oauth
+[✉️ruby-forum]: https://www.rubyforum.org/tag/ruby-openid
 [✉️ruby-forum-img]: https://img.shields.io/discourse/topics?server=https%3A%2F%2Fwww.rubyforum.org&style=flat&logo=discourse&label=Ruby%20Users%20Forum
 
 <!-- RELEASE-NOTES-FOOTER-END -->

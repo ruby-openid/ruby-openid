@@ -198,7 +198,7 @@ repository:
 # checkouts.
 rubyforum:
   # ENV override: KJ_RUBYFORUM_FAMILY_TAG
-  family_tag: "ruby-oauth"
+  family_tag: "ruby-openid"
   # ENV override: KJ_RUBYFORUM_PROJECT_TAG
   project_tag: ""
 

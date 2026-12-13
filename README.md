@@ -11,6 +11,7 @@
 [![OpenCollective Backers][🖇osc-backers-i]][🖇osc-backers] [![OpenCollective Sponsors][🖇osc-sponsors-i]][🖇osc-sponsors] [![Sponsor Me on Github][🖇sponsor-img]][🖇sponsor] [![Liberapay Goal Progress][⛳liberapay-img]][⛳liberapay] [![Donate on PayPal][🖇paypal-img]][🖇paypal] [![Buy me a coffee][🖇buyme-small-img]][🖇buyme] [![Donate at ko-fi.com][🖇kofi-img]][🖇kofi]
 
 <!-- kettle-sponsors:shields:start -->
+<a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/github.svg" alt="services: GitHub"></a> <a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/healthsherpa.svg" alt="sponsor: HealthSherpa"></a> <a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/microsoft.svg" alt="compute: Microsoft"></a>
 <!-- kettle-sponsors:shields:end -->
 
 ## 🌻 Synopsis <a href="https://discord.gg/3qme4XHNKN"><img alt="Galtzo FLOSS Logo by Aboling0, CC BY-SA 4.0" src="https://logos.galtzo.com/assets/images/galtzo-floss/avatar-128px.svg" width="8%" align="right"/></a> <a href="https://ruby-toolbox.com"><img alt="ruby-lang Logo, Yukihiro Matsumoto, Ruby Visual Identity Team, CC BY-SA 2.5" src="https://logos.galtzo.com/assets/images/ruby-lang/avatar-128px.svg" width="8%" align="right"/></a>
@@ -90,6 +91,9 @@ handle the resulting `OpenID::Consumer::Response` according to its status.
 ## 🏢 Corporate Sponsorship
 
 <!-- kettle-sponsors:cards:start -->
+<a href="https://github.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/github.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/github.svg" align="top" alt="Sponsor: GitHub - Copilot Max"></picture></a> <a href="https://healthsherpa.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/healthsherpa.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/healthsherpa.svg" align="top" alt="Sponsor: HealthSherpa - GitHub Sponsors =&gt; @pboling (maintainer)"></picture></a> <a href="https://opensource.microsoft.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/microsoft.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/microsoft.svg" align="top" alt="Sponsor: Microsoft - Azure compute resources"></picture></a>
+
+<sub>Create sponsorship badges for your project with [kettle-sponsors](https://github.com/kettle-dev/kettle-sponsors).</sub>
 <!-- kettle-sponsors:cards:end -->
 
 **If you're working in a company that's making significant use of ruby-openid tools we'd
@@ -148,9 +152,9 @@ The _amazing_ test matrix is powered by the kettle-dev stack.
 
 | Federated [DVCS][💎d-in-dvcs] Repository | Status | Issues | PRs | Wiki | CI |
 |-------------------------------------------------|-------------------------------------------|-------------------|------------------|-----------------|----------------|
-| 🧪 [ruby-openid/ruby-openid on GitLab][📜src-gl] | The Truth | [💚][🤝gl-issues] | [💚][🤝gl-pulls] | [💚][📜gl-wiki] | 🐭 Tiny Matrix |
-| 🧊 [ruby-openid/ruby-openid on CodeBerg][📜src-cb] | An Ethical Mirror ([Donate][🤝cb-donate]) | [💚][🤝cb-issues] | [💚][🤝cb-pulls] | ➖ | ⭕️ No Matrix |
-| 🐙 [ruby-openid/ruby-openid on GitHub][📜src-gh] | Another Mirror | [💚][🤝gh-issues] | [💚][🤝gh-pulls] | [💚][📜gh-wiki] | 💯 Full Matrix |
+| 🧪 [ruby-openid/ruby-openid2 on GitLab][📜src-gl] | The Truth | [💚][🤝gl-issues] | [💚][🤝gl-pulls] | [💚][📜gl-wiki] | 🐭 Tiny Matrix |
+| 🧊 [ruby-openid/ruby-openid2 on CodeBerg][📜src-cb] | An Ethical Mirror ([Donate][🤝cb-donate]) | [💚][🤝cb-issues] | [💚][🤝cb-pulls] | ➖ | ⭕️ No Matrix |
+| 🐙 [ruby-openid/ruby-openid2 on GitHub][📜src-gh] | Another Mirror | [💚][🤝gh-issues] | [💚][🤝gh-pulls] | [💚][📜gh-wiki] | 💯 Full Matrix |
 
 </details>
 
@@ -211,7 +215,7 @@ chat rooms and mailing lists agrees to follow the [![Contributor Covenant 3.0][�
 
 Made with [contributors-img][🖐contrib-rocks].
 
-Also see GitLab Contributors: [https://gitlab.com/ruby-openid/ruby-openid/-/graphs/main][🚎contributors-gl]
+Also see GitLab Contributors: [https://gitlab.com/ruby-openid/ruby-openid2/-/graphs/main][🚎contributors-gl]
 
 ## 📌 Versioning
 
@@ -241,7 +245,7 @@ See [CHANGELOG.md][📌changelog] for a list of releases.
 
 ## 📄 License
 
-The gem is available under the following licenses: [Ruby](https://github.com/ruby-openid/ruby-openid/blob/main/Ruby.md), [Apache Software License 2.0](https://github.com/ruby-openid/ruby-openid/blob/main/Apache%20Software%20License%202.0.md).
+The gem is available under the following licenses: [Ruby](https://github.com/ruby-openid/ruby-openid2/blob/main/Ruby.md), [Apache Software License 2.0](https://github.com/ruby-openid/ruby-openid2/blob/main/Apache%20Software%20License%202.0.md).
 See [LICENSE.md][📄license] for details.
 
 If none of the available licenses suit your use case, please [contact us](mailto:floss@galtzo.com) to discuss a custom commercial license.
@@ -357,15 +361,15 @@ Thanks for RTFM. ☺️
 [✉️ruby-friends]: https://app.daily.dev/squads/rubyfriends
 [✉️ruby-forum-top-img]: https://img.shields.io/discourse/topics?server=https%3A%2F%2Fwww.rubyforum.org&style=flat&logo=discourse&label=Ruby%20Users%20Forum
 [✉️ruby-forum-img]: https://img.shields.io/discourse/topics?server=https%3A%2F%2Fwww.rubyforum.org&style=for-the-badge&logo=discourse&label=Ruby%20Users%20Forum
-[✉️ruby-forum]: https://www.rubyforum.org/tag/ruby-oauth
+[✉️ruby-forum]: https://www.rubyforum.org/tag/ruby-openid
 
 [✇bundle-group-pattern]: https://gist.github.com/pboling/4564780
-[⛳️gem-namespace]: https://github.com/ruby-openid/ruby-openid
+[⛳️gem-namespace]: https://github.com/ruby-openid/ruby-openid2
 [⛳️namespace-img]: https://img.shields.io/badge/namespace-OpenID-3C2D2D.svg?style=square&logo=ruby&logoColor=white
 [⛳️gem-name]: https://clickgems.clickhouse.com/dashboard/ruby-openid
 [⛳️name-img]: https://img.shields.io/badge/name-ruby--openid-3C2D2D.svg?style=square&logo=rubygems&logoColor=red
-[⛳️tag-img]: https://img.shields.io/github/tag/ruby-openid/ruby-openid.svg
-[⛳️tag]: https://github.com/ruby-openid/ruby-openid/releases
+[⛳️tag-img]: https://img.shields.io/github/tag/ruby-openid/ruby-openid2.svg
+[⛳️tag]: https://github.com/ruby-openid/ruby-openid2/releases
 [🚂maint-blog]: http://www.railsbling.com/tags/ruby-openid
 [🚂maint-blog-img]: https://img.shields.io/badge/blog-railsbling-0093D0.svg?style=for-the-badge&logo=rubyonrails&logoColor=orange
 [🚂maint-contact]: http://www.railsbling.com/contact
@@ -397,55 +401,55 @@ Thanks for RTFM. ☺️
 [💁🏼‍♂️peterboling]: http://www.peterboling.com
 [🚂railsbling]: http://www.railsbling.com
 [📜src-gl-img]: https://img.shields.io/badge/GitLab-FBA326?style=for-the-badge&logo=Gitlab&logoColor=orange
-[📜src-gl]: https://gitlab.com/ruby-openid/ruby-openid
+[📜src-gl]: https://gitlab.com/ruby-openid/ruby-openid2
 [📜src-cb-img]: https://img.shields.io/badge/CodeBerg-4893CC?style=for-the-badge&logo=CodeBerg&logoColor=blue
-[📜src-cb]: https://codeberg.org/ruby-openid/ruby-openid
+[📜src-cb]: https://codeberg.org/ruby-openid/ruby-openid2
 [📜src-gh-img]: https://img.shields.io/badge/GitHub-238636?style=for-the-badge&logo=GitHub&logoColor=green
-[📜src-gh]: https://github.com/ruby-openid/ruby-openid
+[📜src-gh]: https://github.com/ruby-openid/ruby-openid2
 [📜docs-cr-rd-img]: https://img.shields.io/badge/RubyDoc-Current_Release-943CD2?style=for-the-badge&logo=readthedocs&logoColor=white
 [📜docs-head-rd-img]: https://img.shields.io/badge/YARD_on_Galtzo.com-HEAD-943CD2?style=for-the-badge&logo=readthedocs&logoColor=white
-[📜gl-wiki]: https://gitlab.com/ruby-openid/ruby-openid/-/wikis/home
-[📜gh-wiki]: https://github.com/ruby-openid/ruby-openid/wiki
+[📜gl-wiki]: https://gitlab.com/ruby-openid/ruby-openid2/-/wikis/home
+[📜gh-wiki]: https://github.com/ruby-openid/ruby-openid2/wiki
 [📜gl-wiki-img]: https://img.shields.io/badge/wiki-gitlab-943CD2.svg?style=for-the-badge&logo=gitlab&logoColor=white
 [📜gh-wiki-img]: https://img.shields.io/badge/wiki-github-943CD2.svg?style=for-the-badge&logo=github&logoColor=white
 [👽dl-rank]: https://clickgems.clickhouse.com/dashboard/ruby-openid
 [👽dl-ranki]: https://img.shields.io/gem/dt/ruby-openid.svg
 [👽version]: https://clickgems.clickhouse.com/dashboard/ruby-openid
 [👽versioni]: https://img.shields.io/gem/v/ruby-openid.svg
-[🏀qlty-mnt]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid
-[🏀qlty-mnti]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid/maintainability.svg
-[🏀qlty-cov]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid/metrics/code?sort=coverageRating
-[🏀qlty-covi]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid/coverage.svg
-[🏀codecov]: https://codecov.io/gh/ruby-openid/ruby-openid
-[🏀codecovi]: https://codecov.io/gh/ruby-openid/ruby-openid/graph/badge.svg
-[🏀coveralls]: https://coveralls.io/github/ruby-openid/ruby-openid?branch=main
-[🏀coveralls-img]: https://coveralls.io/repos/github/ruby-openid/ruby-openid/badge.svg?branch=main
-[🚎ruby-2.7-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/ruby-2.7.yml
-[🚎ruby-3.0-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/ruby-3.0.yml
-[🚎ruby-3.1-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/ruby-3.1.yml
-[🚎ruby-3.2-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/ruby-3.2.yml
-[🚎ruby-3.3-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/ruby-3.3.yml
-[🚎ruby-3.4-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/ruby-3.4.yml
-[🚎jruby-10.0-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/jruby-10.0.yml
-[🚎truby-33.0-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/truffleruby-33.0.yml
-[🚎2-cov-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/coverage.yml
-[🚎2-cov-wfi]: https://github.com/ruby-openid/ruby-openid/actions/workflows/coverage.yml/badge.svg
-[🚎3-hd-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/heads.yml
-[🚎3-hd-wfi]: https://github.com/ruby-openid/ruby-openid/actions/workflows/heads.yml/badge.svg
-[🚎5-st-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/style.yml
-[🚎5-st-wfi]: https://github.com/ruby-openid/ruby-openid/actions/workflows/style.yml/badge.svg
-[🚎9-t-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/truffle.yml
-[🚎9-t-wfi]: https://github.com/ruby-openid/ruby-openid/actions/workflows/truffle.yml/badge.svg
-[🚎10-j-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/jruby.yml
-[🚎10-j-wfi]: https://github.com/ruby-openid/ruby-openid/actions/workflows/jruby.yml/badge.svg
-[🚎11-c-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/current.yml
-[🚎11-c-wfi]: https://github.com/ruby-openid/ruby-openid/actions/workflows/current.yml/badge.svg
-[🚎12-crh-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/dep-heads.yml
-[🚎12-crh-wfi]: https://github.com/ruby-openid/ruby-openid/actions/workflows/dep-heads.yml/badge.svg
-[🚎13-🔒️-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/locked_deps.yml
-[🚎13-🔒️-wfi]: https://github.com/ruby-openid/ruby-openid/actions/workflows/locked_deps.yml/badge.svg
-[🚎14-🔓️-wf]: https://github.com/ruby-openid/ruby-openid/actions/workflows/unlocked_deps.yml
-[🚎14-🔓️-wfi]: https://github.com/ruby-openid/ruby-openid/actions/workflows/unlocked_deps.yml/badge.svg
+[🏀qlty-mnt]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid2
+[🏀qlty-mnti]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid2/maintainability.svg
+[🏀qlty-cov]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid2/metrics/code?sort=coverageRating
+[🏀qlty-covi]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid2/coverage.svg
+[🏀codecov]: https://codecov.io/gh/ruby-openid/ruby-openid2
+[🏀codecovi]: https://codecov.io/gh/ruby-openid/ruby-openid2/graph/badge.svg
+[🏀coveralls]: https://coveralls.io/github/ruby-openid/ruby-openid2?branch=main
+[🏀coveralls-img]: https://coveralls.io/repos/github/ruby-openid/ruby-openid2/badge.svg?branch=main
+[🚎ruby-2.7-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/ruby-2.7.yml
+[🚎ruby-3.0-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/ruby-3.0.yml
+[🚎ruby-3.1-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/ruby-3.1.yml
+[🚎ruby-3.2-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/ruby-3.2.yml
+[🚎ruby-3.3-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/ruby-3.3.yml
+[🚎ruby-3.4-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/ruby-3.4.yml
+[🚎jruby-10.0-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/jruby-10.0.yml
+[🚎truby-33.0-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/truffleruby-33.0.yml
+[🚎2-cov-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/coverage.yml
+[🚎2-cov-wfi]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/coverage.yml/badge.svg
+[🚎3-hd-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/heads.yml
+[🚎3-hd-wfi]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/heads.yml/badge.svg
+[🚎5-st-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/style.yml
+[🚎5-st-wfi]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/style.yml/badge.svg
+[🚎9-t-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/truffle.yml
+[🚎9-t-wfi]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/truffle.yml/badge.svg
+[🚎10-j-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/jruby.yml
+[🚎10-j-wfi]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/jruby.yml/badge.svg
+[🚎11-c-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/current.yml
+[🚎11-c-wfi]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/current.yml/badge.svg
+[🚎12-crh-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/dep-heads.yml
+[🚎12-crh-wfi]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/dep-heads.yml/badge.svg
+[🚎13-🔒️-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/locked_deps.yml
+[🚎13-🔒️-wfi]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/locked_deps.yml/badge.svg
+[🚎14-🔓️-wf]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/unlocked_deps.yml
+[🚎14-🔓️-wfi]: https://github.com/ruby-openid/ruby-openid2/actions/workflows/unlocked_deps.yml/badge.svg
 [💎ruby-2.7i]: https://img.shields.io/badge/Ruby-2.7-DF00CA?style=for-the-badge&logo=ruby&logoColor=white
 [💎ruby-3.0i]: https://img.shields.io/badge/Ruby-3.0-CC342D?style=for-the-badge&logo=ruby&logoColor=white
 [💎ruby-3.1i]: https://img.shields.io/badge/Ruby-3.1-CC342D?style=for-the-badge&logo=ruby&logoColor=white
@@ -459,34 +463,34 @@ Thanks for RTFM. ☺️
 [💎jruby-10.0i]: https://img.shields.io/badge/JRuby-10.0-FBE742?style=for-the-badge&logo=ruby&logoColor=red
 [💎jruby-c-i]: https://img.shields.io/badge/JRuby-current-FBE742?style=for-the-badge&logo=ruby&logoColor=green
 [💎jruby-headi]: https://img.shields.io/badge/JRuby-HEAD-FBE742?style=for-the-badge&logo=ruby&logoColor=blue
-[🤝gh-issues]: https://github.com/ruby-openid/ruby-openid/issues
-[🤝gh-pulls]: https://github.com/ruby-openid/ruby-openid/pulls
-[🤝gl-issues]: https://gitlab.com/ruby-openid/ruby-openid/-/issues
-[🤝gl-pulls]: https://gitlab.com/ruby-openid/ruby-openid/-/merge_requests
-[🤝cb-issues]: https://codeberg.org/ruby-openid/ruby-openid/issues
-[🤝cb-pulls]: https://codeberg.org/ruby-openid/ruby-openid/pulls
+[🤝gh-issues]: https://github.com/ruby-openid/ruby-openid2/issues
+[🤝gh-pulls]: https://github.com/ruby-openid/ruby-openid2/pulls
+[🤝gl-issues]: https://gitlab.com/ruby-openid/ruby-openid2/-/issues
+[🤝gl-pulls]: https://gitlab.com/ruby-openid/ruby-openid2/-/merge_requests
+[🤝cb-issues]: https://codeberg.org/ruby-openid/ruby-openid2/issues
+[🤝cb-pulls]: https://codeberg.org/ruby-openid/ruby-openid2/pulls
 [🤝cb-donate]: https://donate.codeberg.org/
-[🤝contributing]: https://github.com/ruby-openid/ruby-openid/blob/main/CONTRIBUTING.md
-[🏀codecov-g]: https://codecov.io/gh/ruby-openid/ruby-openid/graph/badge.svg
+[🤝contributing]: https://github.com/ruby-openid/ruby-openid2/blob/main/CONTRIBUTING.md
+[🏀codecov-g]: https://codecov.io/gh/ruby-openid/ruby-openid2/graph/badge.svg
 [🖐contrib-rocks]: https://contrib.rocks
-[🖐contributors]: https://github.com/ruby-openid/ruby-openid/graphs/contributors
-[🖐contributors-img]: https://contrib.rocks/image?repo=ruby-openid/ruby-openid
-[🚎contributors-gl]: https://gitlab.com/ruby-openid/ruby-openid/-/graphs/main
-[🪇conduct]: https://github.com/ruby-openid/ruby-openid/blob/main/CODE_OF_CONDUCT.md
+[🖐contributors]: https://github.com/ruby-openid/ruby-openid2/graphs/contributors
+[🖐contributors-img]: https://contrib.rocks/image?repo=ruby-openid/ruby-openid2
+[🚎contributors-gl]: https://gitlab.com/ruby-openid/ruby-openid2/-/graphs/main
+[🪇conduct]: https://github.com/ruby-openid/ruby-openid2/blob/main/CODE_OF_CONDUCT.md
 [🪇conduct-img]: https://img.shields.io/badge/Contributor_Covenant-3.0-259D6C.svg
 [📌pvc]: http://guides.rubygems.org/patterns/#pessimistic-version-constraint
 [📌semver]: https://semver.org/spec/v2.0.0.html
 [📌semver-img]: https://img.shields.io/badge/semver-2.0.0-259D6C.svg?style=flat
 [📌semver-breaking]: https://github.com/semver/semver/issues/716#issuecomment-869336139
 [📌major-versions-not-sacred]: https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html
-[📌changelog]: https://github.com/ruby-openid/ruby-openid/blob/main/CHANGELOG.md
+[📌changelog]: https://github.com/ruby-openid/ruby-openid2/blob/main/CHANGELOG.md
 [📗keep-changelog]: https://keepachangelog.com/en/1.0.0/
 [📗keep-changelog-img]: https://img.shields.io/badge/keep--a--changelog-1.0.0-34495e.svg?style=flat
 [📌gitmoji]: https://gitmoji.dev
 [📌gitmoji-img]: https://img.shields.io/badge/gitmoji_commits-%20%F0%9F%98%9C%20%F0%9F%98%8D-34495e.svg?style=flat-square
 [🧮kloc]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 [🧮kloc-img]: https://img.shields.io/badge/KLOC-3.832-FFDD67.svg?style=for-the-badge&logo=YouTube&logoColor=blue
-[🔐security]: https://github.com/ruby-openid/ruby-openid/blob/main/SECURITY.md
+[🔐security]: https://github.com/ruby-openid/ruby-openid2/blob/main/SECURITY.md
 [🔐security-img]: https://img.shields.io/badge/security-policy-259D6C.svg?style=flat
 [📄copyright-notice-explainer]: https://opensource.stackexchange.com/questions/5778/why-do-licenses-such-as-the-mit-license-specify-a-single-year
 [📄license]: LICENSE.md
@@ -502,7 +506,7 @@ Thanks for RTFM. ☺️
 [🚎yard-current]: http://rubydoc.info/gems/ruby-openid
 [🚎yard-head]: https://ruby-openid.galtzo.com
 [💎stone_checksums]: https://github.com/galtzo-floss/stone_checksums
-[💎SHA_checksums]: https://gitlab.com/ruby-openid/ruby-openid/-/tree/main/checksums
+[💎SHA_checksums]: https://gitlab.com/ruby-openid/ruby-openid2/-/tree/main/checksums
 [💎rlts]: https://github.com/rubocop-lts/rubocop-lts
 [💎rlts-img]: https://img.shields.io/badge/code_style_&_linting-rubocop--lts-34495e.svg?plastic&logo=ruby&logoColor=white
 [💎appraisal2]: https://github.com/appraisal-rb/appraisal2
@@ -515,8 +519,8 @@ Thanks for RTFM. ☺️
 |---|---|
 | Package | ruby-openid |
 | Description | 🪪 A library for consuming and serving OpenID identities. |
-| Homepage | https://github.com/ruby-openid/ruby-openid |
-| Source | https://github.com/ruby-openid/ruby-openid |
+| Homepage | https://github.com/ruby-openid/ruby-openid2 |
+| Source | https://github.com/ruby-openid/ruby-openid2 |
 | License | `Ruby` OR `Apache Software License 2.0` |
 | Funding | https://github.com/sponsors/pboling, https://ko-fi.com/pboling, https://liberapay.com/pboling/donate, https://opencollective.com/ruby-openid, https://thanks.dev/gh/pboling, https://www.buymeacoffee.com/pboling |
 

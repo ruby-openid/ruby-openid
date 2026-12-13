@@ -29,7 +29,7 @@ Gem::Specification.new do |spec|
 
   spec.summary = "🪪 A library for consuming and serving OpenID identities."
   spec.description = "🪪 A library for consuming and serving OpenID identities."
-  spec.homepage = "https://github.com/ruby-openid/ruby-openid"
+  spec.homepage = "https://github.com/ruby-openid/ruby-openid2"
   spec.licenses = ["Ruby", "Apache Software License 2.0"]
   spec.required_ruby_version = ">= 2.7.0"
 
@@ -60,7 +60,7 @@ Gem::Specification.new do |spec|
   spec.metadata["wiki_uri"] = "#{spec.homepage}/wiki"
   spec.metadata["news_uri"] = "https://www.railsbling.com/tags/#{spec.name}"
   spec.metadata["discord_uri"] = "https://discord.gg/3qme4XHNKN"
-  spec.metadata["mailing_list_uri"] = "https://www.rubyforum.org/tag/ruby-oauth"
+  spec.metadata["mailing_list_uri"] = "https://www.rubyforum.org/tag/ruby-openid"
   spec.metadata["rubygems_mfa_required"] = "true"
 
   gemspec_root = __dir__
@@ -134,7 +134,7 @@ Gem::Specification.new do |spec|
   #       and preferably a modular one (see gemfiles/modular/*.gemfile).
 
   # Dev, Test, & Release Tasks
-  spec.add_development_dependency("kettle-dev", "~> 3.1", ">= 3.1.47")             # ruby >= 2.7.0
+  spec.add_development_dependency("kettle-dev", "~> 3.1", ">= 3.1.48")             # ruby >= 2.7.0
 
   # Security
   spec.add_development_dependency("bundler-audit", "~> 0.9.3")                      # ruby >= 2.0.0
@@ -149,7 +149,7 @@ Gem::Specification.new do |spec|
   # Loads version files in anonymous namespaces for coverage without constant redefinition warnings.
   spec.add_development_dependency("anonymous_loader", "~> 0.1", ">= 0.1.5")         # ruby >= 2.2.0
   spec.add_development_dependency("appraisal2", "~> 3.2", ">= 3.2.9")               # ruby >= 1.8.7, for testing against multiple versions of dependencies
-  spec.add_development_dependency("kettle-test", "~> 2.0", ">= 2.0.34")            # ruby >= 2.7.0
+  spec.add_development_dependency("kettle-test", "~> 2.0", ">= 2.0.35")            # ruby >= 2.7.0
   spec.add_development_dependency("turbo_tests2", "~> 4.0", ">= 4.0.4")           # ruby >= 2.4.0, default kettle-test runner
 
   # Releasing
