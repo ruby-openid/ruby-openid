@@ -12,9 +12,9 @@ authors:
     orcid: 'https://orcid.org/0009-0008-8519-441X'
 identifiers:
   - type: url
-    value: 'https://github.com/ruby-openid/ruby-openid2'
+    value: 'https://github.com/ruby-openid/ruby-openid'
     description: "ruby-openid"
-repository-code: 'https://github.com/ruby-openid/ruby-openid2'
+repository-code: 'https://github.com/ruby-openid/ruby-openid'
 abstract: >-
   ruby-openid
 license: See license file

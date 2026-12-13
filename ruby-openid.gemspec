@@ -29,7 +29,7 @@ Gem::Specification.new do |spec|
 
   spec.summary = "🪪 A library for consuming and serving OpenID identities."
   spec.description = "🪪 A library for consuming and serving OpenID identities."
-  spec.homepage = "https://github.com/ruby-openid/ruby-openid2"
+  spec.homepage = "https://github.com/ruby-openid/ruby-openid"
   spec.licenses = ["Ruby", "Apache Software License 2.0"]
   spec.required_ruby_version = ">= 2.7.0"
 
