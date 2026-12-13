@@ -1,0 +1,12 @@
+# kettle-fwd configuration for this (canonical) gem.
+# Each key under `fwd` is a forwarding gem generated into fwd/<name>/.
+# The canonical gem name and entrypoint come from this repo's gemspec.
+fwd:
+  ruby-openid2:
+    canonical_requirement: "~> 3.2"
+    namespaces: []
+    require_paths: auto
+    executables: auto
+    post_install_message: true
+    runtime_warning: false
+    tag_prefix: "ruby-openid2/"
