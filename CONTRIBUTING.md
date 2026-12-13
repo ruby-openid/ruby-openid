@@ -297,14 +297,14 @@ this with `BUNDLE_FROZEN=true`: frozen mode fails when Bundler needs that
 reconciliation.
 
 [📜src-gl]: https://gitlab.com/ruby-openid/ruby-openid2
-[📜src-cb]: https://codeberg.org/ruby-openid/ruby-openid2
+[📜src-cb]: https://codeberg.org/ruby-openid/ruby-openid
 [📜src-gh]: https://github.com/ruby-openid/ruby-openid
 [🧪build]: https://github.com/ruby-openid/ruby-openid/actions
 [🤝conduct]: https://github.com/ruby-openid/ruby-openid/blob/main/CODE_OF_CONDUCT.md
 [🖐contrib-rocks]: https://contrib.rocks
 [🖐contributors]: https://github.com/ruby-openid/ruby-openid/graphs/contributors
 [🚎contributors-gl]: https://gitlab.com/ruby-openid/ruby-openid2/-/graphs/main
-[🖐contributors-img]: https://contrib.rocks/image?repo=ruby-openid/ruby-openid2
+[🖐contributors-img]: https://contrib.rocks/image?repo=ruby-openid/ruby-openid
 [💎gem-coop]: https://gem.coop
 [🔒️rubygems-security-guide]: https://guides.rubygems.org/security/#building-gems
 [🔒️rubygems-checksums-pr]: https://github.com/rubygems/rubygems/pull/6022
