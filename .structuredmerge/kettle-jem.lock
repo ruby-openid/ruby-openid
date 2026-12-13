@@ -11,6 +11,7 @@ template_state:
     - ".git-hooks/commit-msg"
     - ".git-hooks/commit-subjects-goalie.txt"
     - ".git-hooks/prepare-commit-msg"
+    - ".github/COPILOT_INSTRUCTIONS.md"
     - ".github/FUNDING.yml"
     - ".github/copilot_instructions.md"
     - ".github/workflows/auto-assign.yml"
@@ -48,6 +49,7 @@ template_state:
     - AGENTS.md
     - Appraisal.root.gemfile
     - Appraisals
+    - CITATION.cff
     - CODE_OF_CONDUCT.md
     - CONTRIBUTING.md
     - FUNDING.md
