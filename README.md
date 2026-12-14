@@ -416,10 +416,10 @@ Thanks for RTFM. ☺️
 [👽dl-ranki]: https://img.shields.io/gem/dt/ruby-openid.svg
 [👽version]: https://clickgems.clickhouse.com/dashboard/ruby-openid
 [👽versioni]: https://img.shields.io/gem/v/ruby-openid.svg
-[🏀qlty-mnt]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid2
-[🏀qlty-mnti]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid2/maintainability.svg
-[🏀qlty-cov]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid2/metrics/code?sort=coverageRating
-[🏀qlty-covi]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid2/coverage.svg
+[🏀qlty-mnt]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid
+[🏀qlty-mnti]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid/maintainability.svg
+[🏀qlty-cov]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid/metrics/code?sort=coverageRating
+[🏀qlty-covi]: https://qlty.sh/gh/ruby-openid/projects/ruby-openid/coverage.svg
 [🏀codecov]: https://codecov.io/gh/ruby-openid/ruby-openid
 [🏀codecovi]: https://codecov.io/gh/ruby-openid/ruby-openid/graph/badge.svg
 [🏀coveralls]: https://coveralls.io/github/ruby-openid/ruby-openid?branch=main
