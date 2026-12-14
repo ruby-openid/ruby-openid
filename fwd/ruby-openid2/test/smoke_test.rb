@@ -12,7 +12,7 @@ class RubyOpenid2SmokeTest < Minitest::Test
   end
 
   def canonical_spec
-    Dir.chdir(ROOT) { Gem::Specification.load(File.join(ROOT, "ruby-openid.gemspec")) }
+    Gem::Specification.load(File.join(ROOT, "ruby-openid.gemspec"))
   end
 
   def test_require_loads_canonical_entrypoint
