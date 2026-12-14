@@ -3,6 +3,8 @@
 # The canonical gem name and entrypoint come from this repo's gemspec.
 fwd:
   ruby-openid2:
+    authors: ["Peter H. Boling"]
+    canonical_namespace: OpenID
     canonical_requirement: "~> 3.2"
     namespaces: []
     require_paths: auto
